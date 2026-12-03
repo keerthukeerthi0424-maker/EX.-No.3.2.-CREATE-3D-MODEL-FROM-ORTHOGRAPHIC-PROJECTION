@@ -12,15 +12,15 @@ To create a 3D model from given orthographic projection.
 ## PROCEDURE:
 1.	Open new file and then select sketch icon.
 2.	Select XY plane for sketching.
-3.	Draw a circle of diameter 200 mm at the origin using the Circle tool.
-4.  Draw a square of 120 mm x 120 mm at the centre of the circle.
+3.	Draw a circle of diameter 220m at the origin using the Circle tool.
+4.  Draw a square of 60m x 60m at the centre of the circle.
 5.  Use the Trim tool to remove the unwanted lower portion of the circle and complete the arch-shaped profile.
 <img width="1012" height="595" alt="image" src="https://github.com/user-attachments/assets/1582b3ba-d647-498f-913c-2d042177613b" />
 
 6.  Finish the sketch and select the closed arch profile.
 7.  Use the Extrude command and set the distance to 150 mm with Symmetric direction.
 8.  Select the side plane and create a new sketch.
-9.  Draw two concentric circles of diameters 120 mm and 60 mm at the required position.
+9.  Draw two concentric circles of diameters 120m and 40m at the required position.
 10. Finish the sketch and extrude the circular profile by 30 mm to create the side projection.
 11. Select the Mirror command from the Create menu.
 12. Select the side projection as the object and choose the YZ plane as the mirror plane.
