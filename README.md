@@ -11,37 +11,30 @@ To create a 3D model from given orthographic projection.
 
 ## PROCEDURE:
 1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+2.	Select XY plane for sketching.
+3.	Draw a circle of diameter 200 mm at the origin using the Circle tool.
+4.  Draw a square of 120 mm x 120 mm at the centre of the circle.
+5.  Use the Trim tool to remove the unwanted lower portion of the circle and complete the arch-shaped profile.
+<img width="1012" height="595" alt="image" src="https://github.com/user-attachments/assets/1582b3ba-d647-498f-913c-2d042177613b" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+6.  Finish the sketch and select the closed arch profile.
+7.  Use the Extrude command and set the distance to 150 mm with Symmetric direction.
+8.  Select the side plane and create a new sketch.
+9.  Draw two concentric circles of diameters 120 mm and 60 mm at the required position.
+10. Finish the sketch and extrude the circular profile by 30 mm to create the side projection.
+11. Select the Mirror command from the Create menu.
+12. Select the side projection as the object and choose the YZ plane as the mirror plane.
+13. Click OK to create the projection on the opposite side.
+14. Create a sketch on the top curved face and draw a circle of diameter 20 mm at the centre.
+15. Use Extrude to Cut the hole.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="1141" height="807" alt="Screenshot 2026-12-03 200417" src="https://github.com/user-attachments/assets/457b450b-cc94-47e9-bde0-c737424c8f75" />
+<img width="1078" height="751" alt="Screenshot 2026-12-03 200301" src="https://github.com/user-attachments/assets/2000dee1-3924-4abe-a2f0-2774696a4d91" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
